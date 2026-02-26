@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Coffee</title>
+
+    <!-- link css bootstrap -->
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
+    <!-- script js bootstrap -->
+    <script src="./bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- icon link cdn -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- link header css -->
+    <link rel="stylesheet" href="/Project-ECoffee/style/header.css">
+    <!-- link banner css -->
+    <link rel="stylesheet" href="/Project-ECoffee/style/banner.css">
+    <!-- link footer css -->
+    <link rel="stylesheet" href="/Project-ECoffee/style/footer.css">
+
+</head>
+<body>
+    
+    <!-- header --> 
+    <header class="container-fluid py-2">
+        <nav class="container navbar h-100">
+
+            <!-- logo -->
+            <a class=" navbar-brand fs-3 text-light fw-bold" href="">Coffee Shop</a>
+
+            <!-- menu -->
+            <ul class="nav gap-3 d-none d-lg-flex">
+                <li>
+                    <a href="#banner" class="nav-link text-light">SHOP</a>
+                </li>
+                <li class="">
+                    <a href="#product" class="nav-link text-light">PRODUCT</a>
+                </li>
+                <li class="">
+                    <a href="#service" class="nav-link text-light">SERVICE</a>
+                </li>
+                <li class="">
+                    <a href="#contect" class="nav-link text-light">CONTECT</a>
+                </li>
+            </ul>
+
+            <!-- search & icon -->
+            <div class="d-lg-flex d-none align-items-center">
+                <input type="search" id="Inputsearch" class="form-control shadow-none rounded-pill" placeholder="Search coffee...">
+                <i class="bi bi-cart2 fs-4 text-light ms-3 p-2 py-1 rounded-1"></i>
+            </div>
+
+            <!-- icon sidber -->
+            <i class="bi bi-list text-light d-lg-none fs-5 d-lg-flex me-3 p-2" data-bs-target="#sidbar" data-bs-toggle="offcanvas"></i>
+        </nav>
+
+        <!-- sidebar -->
+        <div class="offcanvas w-75 d-lg-none offcanvas-start py-2" data-bs-scroll="true" tabindex="-1" id="sidbar" aria-labelledby="offcanvasWithBothOptionsLabel">
+        
+        <div class="offcanvas-header border-bottom" >
+            <h3 class="text-light">Coffee Shop</h3>
+            <button type="button" class="btn-close bg-light" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <div class="offcanvas-body p-0">
+             <ul class="nav flex-column">
+                <li class="nav-item py-2"><a href="" class="nav-link text-light fs-4">SHOP</a>
+                </li>
+                <li class="nav-item py-2">
+                    <a href="" class="nav-link text-light fs-4">ABOUT</a>
+                </li>
+                <li class="nav-item py-2">
+                    <a href="" class="nav-link text-light fs-4">SERVISE</a>
+                </li>
+                <li class="nav-item py-2">
+                    <a href="" class="nav-link text-light fs-4">CONTECT</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    </header>
+ 
+    <!-- main -->
+    <main>
+        
+        <!-- banner -->
+        <div class="container-fluid" id="banner">
+
+            <div class="container row mx-auto h-100">
+                <!-- banner left (Detail)-->
+                <div class=" text-light col-12 pe-5 h-100 col-md-6 justify-content-center align-items-start d-flex flex-column" id="banner-item">
+                    <h1 id="text-banner">Craft Your Perfect Cup</h1>
+                    <p class="p-0 pe-md-2 pe-lg-5" style="color: rgb(175, 150, 150);">Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+                        Eaque vitae, maiores harum inventore sint voluptas , aspernatur ducimus fugiat consectetur neque ea!</p>
+                    <button id="btn-ex" class="btn border-none btn-warning p-2 col-8 col-lg-4">Explore Collection</button>
+                </div>
+    
+                <!-- banner right (image)-->
+                <div class="col-12 col-md-6 h-100" id="banner-item">
+                    <img class="w-100 h-100 object-fit-contain pb-5" src="./assets/image/coffee1.png" alt="logo-banner">
+                </div>
+            </div>
+        </div>
+
+        <!-- button selection show product -->
+        <div class="container-fluid p-0" id="product" style="background-color: rgb(103, 11, 11);">
+            <div class="container row d-flex align-items-center mx-auto w-100 h-100">
+                <!-- title select -->
+                <div class="text-light col-12 col-md-6">
+                    <h3 class="fw-semibold">Our Selection</h3>
+                    <p style="color: rgb(141, 128, 128);">Have 200 product</p>
+                </div>
+                <div class="text-light col-12 col-md-6 d-flex justify-content-end gap-3">  
+                    <!-- list button -->
+                    <ul class="nav nav-pills" id="pills-tab" role="tablist">
+                        <li role="proesentation"><button class="nav-link" id="all-tap" data-bs-toggle="pill" data-bs-target="#all" type="button" role="tab" aria-controls="pills-home" aria-selected="true">All</button></li>
+                        <li role="proesentation"><button class="nav-link" id="milktea-tap" data-bs-toggle="pill" data-bs-target="#milktea" role="tab" type="button" aria-controls="pills-profile" aria-selected="false">Milk Tea</button></li>
+                        <li role="presentation"><button class="nav-link" id="coffee-tap" data-bs-toggle="pill" data-bs-target="#coffee" type="button" role="tab" aria-controls="pills-contect" aria-selected="false">Coffee</button></li>
+                    </ul>
+                </div>
+                
+                <!-- main content -->
+                <div class="container-fluid p-0" style="background-color: rgb(103, 11   , 11);">
+                    <div class="container py-4 text-light p-0">
+                        <!-- Tab panes -->
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="all" role="tabpanel" aria-labelledby="all-tab" tabindex="0">
+                                <h2 class="text-decoration-underline">All Product</h2>
+                                <!-- main card -->
+                                <div class="row py-4 p-0">
+                                    <!-- card -->
+                                    <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 480px;">
+                                        <div class="card h-100">
+                                            <!-- card image -->
+                                            <div class="card-header p-0" style="height: 60%;">
+                                                <img src="/Project-ECoffee/assets/image/image.png" class="w-100 h-100 object-fit-cover img-thumbnail rounded-3" alt="">
+                                            </div>
+                                            <!-- card -->
+                                            <div class="card-body" style="height: 40%;">
+                                                <h4>coffee</h4>
+                                                <p class="m-0">Lorem ipsum dolor similique ut blanditiis repudiandae?</p>
+                                                <p class="m-0 py-2">$1.5$</p>
+                                                <div class="d-flex justify-content-between">
+                                                    <button class="btn px-3 btn-primary">Add To Card</button>
+                                                    <button class="btn px-3 btn-danger">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- card -->
+                                    <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 480px;">
+                                        <div class="card h-100">
+                                            <!-- card image -->
+                                            <div class="card-header p-0" style="height: 60%;">
+                                                <img src="/Project-ECoffee/assets/image/image.png" class="w-100 h-100 object-fit-cover img-thumbnail rounded-3" alt="">
+                                            </div>
+                                            <!-- card -->
+                                            <div class="card-body" style="height: 40%;">
+                                                <h4>coffee</h4>
+                                                <p class="m-0">Lorem ipsum dolor similique ut blanditiis repudiandae?</p>
+                                                <p class="m-0 py-2">$1.5$</p>
+                                                <div class="d-flex justify-content-between">
+                                                    <button class="btn px-3 btn-primary">Add To Card</button>
+                                                    <button class="btn px-3 btn-danger">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- card -->
+                                    <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 480px;">
+                                        <div class="card h-100">
+                                            <!-- card image -->
+                                            <div class="card-header p-0" style="height: 60%;">
+                                                <img src="/Project-ECoffee/assets/image/image.png" class="w-100 h-100 object-fit-cover img-thumbnail rounded-3" alt="">
+                                            </div>
+                                            <!-- card -->
+                                            <div class="card-body" style="height: 40%;">
+                                                <h4>coffee</h4>
+                                                <p class="m-0">Lorem ipsum dolor similique ut blanditiis repudiandae?</p>
+                                                <p class="m-0 py-2">$1.5$</p>
+                                                <div class="d-flex justify-content-between">
+                                                    <button class="btn px-3 btn-primary">Add To Card</button>
+                                                    <button class="btn px-3 btn-danger">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- card -->
+                                    <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 480px;">
+                                        <div class="card h-100">
+                                            <!-- card image -->
+                                            <div class="card-header p-0" style="height: 60%;">
+                                                <img src="/Project-ECoffee/assets/image/image.png" class="w-100 h-100 object-fit-cover img-thumbnail rounded-3" alt="">
+                                            </div>
+                                            <!-- card -->
+                                            <div class="card-body" style="height: 40%;">
+                                                <h4>coffee</h4>
+                                                <p class="m-0">Lorem ipsum dolor similique ut blanditiis repudiandae?</p>
+                                                <p class="m-0 py-2">$1.5$</p>
+                                                <div class="d-flex justify-content-between">
+                                                    <button class="btn px-3 btn-primary">Add To Card</button>
+                                                    <button class="btn px-3 btn-danger">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                            <div class="tab-pane active" id="milktea" role="tabpanel" aria-labelledby="milktea-tab" tabindex="0">
+                                <h2 class="text-decoration-underline" >Milk Tea </h2>
+                                <!-- main card -->
+                                <div class="row py-4 p-0">
+                                    <!-- card -->
+                                    <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 480px;">
+                                        <div class="card h-100">
+                                            <!-- card image -->
+                                            <div class="card-header p-0" style="height: 60%;">
+                                                <img src="/Project-ECoffee/assets/image/image.png" class="w-100 h-100 object-fit-cover img-thumbnail rounded-3" alt="">
+                                            </div>
+                                            <!-- card -->
+                                            <div class="card-body" style="height: 40%;">
+                                                <h4>coffee</h4>
+                                                <p class="m-0">Lorem ipsum dolor similique ut blanditiis repudiandae?</p>
+                                                <p class="m-0 py-2">$1.5$</p>
+                                                <div class="d-flex justify-content-between">
+                                                    <button class="btn px-3 btn-primary">Add To Card</button>
+                                                    <button class="btn px-3 btn-danger">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- card -->
+                                    <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 480px;">
+                                        <div class="card h-100">
+                                            <!-- card image -->
+                                            <div class="card-header p-0" style="height: 60%;">
+                                                <img src="/Project-ECoffee/assets/image/image.png" class="w-100 h-100 object-fit-cover img-thumbnail rounded-3" alt="">
+                                            </div>
+                                            <!-- card -->
+                                            <div class="card-body" style="height: 40%;">
+                                                <h4>coffee</h4>
+                                                <p class="m-0">Lorem ipsum dolor similique ut blanditiis repudiandae?</p>
+                                                <p class="m-0 py-2">$1.5$</p>
+                                                <div class="d-flex justify-content-between">
+                                                    <button class="btn px-3 btn-primary">Add To Card</button>
+                                                    <button class="btn px-3 btn-danger">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- card -->
+                                    <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 480px;">
+                                        <div class="card h-100">
+                                            <!-- card image -->
+                                            <div class="card-header p-0" style="height: 60%;">
+                                                <img src="/Project-ECoffee/assets/image/image.png" class="w-100 h-100 object-fit-cover img-thumbnail rounded-3" alt="">
+                                            </div>
+                                            <!-- card -->
+                                            <div class="card-body" style="height: 40%;">
+                                                <h4>coffee</h4>
+                                                <p class="m-0">Lorem ipsum dolor similique ut blanditiis repudiandae?</p>
+                                                <p class="m-0 py-2">$1.5$</p>
+                                                <div class="d-flex justify-content-between">
+                                                    <button class="btn px-3 btn-primary">Add To Card</button>
+                                                    <button class="btn px-3 btn-danger">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- card -->
+                                    <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 480px;">
+                                        <div class="card h-100">
+                                            <!-- card image -->
+                                            <div class="card-header p-0" style="height: 60%;">
+                                                <img src="/Project-ECoffee/assets/image/image.png" class="w-100 h-100 object-fit-cover img-thumbnail rounded-3" alt="">
+                                            </div>
+                                            <!-- card -->
+                                            <div class="card-body" style="height: 40%;">
+                                                <h4>coffee</h4>
+                                                <p class="m-0">Lorem ipsum dolor similique ut blanditiis repudiandae?</p>
+                                                <p class="m-0 py-2">$1.5$</p>
+                                                <div class="d-flex justify-content-between">
+                                                    <button class="btn px-3 btn-primary">Add To Card</button>
+                                                    <button class="btn px-3 btn-danger">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                            <div class="tab-pane active" id="coffee" role="tabpanel" aria-labelledby="coffee-tab" tabindex="0">
+                                <h2 class="text-decoration-underline" >Coffee</h2>
+                                <!-- main card -->
+                                <div class="row py-4 p-0">
+                                    <!-- card -->
+                                    <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 480px;">
+                                        <div class="card h-100">
+                                            <!-- card image -->
+                                            <div class="card-header p-0" style="height: 60%;">
+                                                <img src="/Project-ECoffee/assets/image/image.png" class="w-100 h-100 object-fit-cover img-thumbnail rounded-3" alt="">
+                                            </div>
+                                            <!-- card -->
+                                            <div class="card-body" style="height: 40%;">
+                                                <h4>coffee</h4>
+                                                <p class="m-0">Lorem ipsum dolor similique ut blanditiis repudiandae?</p>
+                                                <p class="m-0 py-2">$1.5$</p>
+                                                <div class="d-flex justify-content-between">
+                                                    <button class="btn px-3 btn-primary">Add To Card</button>
+                                                    <button class="btn px-3 btn-danger">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- card -->
+                                    <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 480px;">
+                                        <div class="card h-100">
+                                            <!-- card image -->
+                                            <div class="card-header p-0" style="height: 60%;">
+                                                <img src="/Project-ECoffee/assets/image/image.png" class="w-100 h-100 object-fit-cover img-thumbnail rounded-3" alt="">
+                                            </div>
+                                            <!-- card -->
+                                            <div class="card-body" style="height: 40%;">
+                                                <h4>coffee</h4>
+                                                <p class="m-0">Lorem ipsum dolor similique ut blanditiis repudiandae?</p>
+                                                <p class="m-0 py-2">$1.5$</p>
+                                                <div class="d-flex justify-content-between">
+                                                    <button class="btn px-3 btn-primary">Add To Card</button>
+                                                    <button class="btn px-3 btn-danger">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- card -->
+                                    <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 480px;">
+                                        <div class="card h-100">
+                                            <!-- card image -->
+                                            <div class="card-header p-0" style="height: 60%;">
+                                                <img src="/Project-ECoffee/assets/image/image.png" class="w-100 h-100 object-fit-cover img-thumbnail rounded-3" alt="">
+                                            </div>
+                                            <!-- card -->
+                                            <div class="card-body" style="height: 40%;">
+                                                <h4>coffee</h4>
+                                                <p class="m-0">Lorem ipsum dolor similique ut blanditiis repudiandae?</p>
+                                                <p class="m-0 py-2">$1.5$</p>
+                                                <div class="d-flex justify-content-between">
+                                                    <button class="btn px-3 btn-primary">Add To Card</button>
+                                                    <button class="btn px-3 btn-danger">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- card -->
+                                    <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 480px;">
+                                        <div class="card h-100">
+                                            <!-- card image -->
+                                            <div class="card-header p-0" style="height: 60%;">
+                                                <img src="/Project-ECoffee/assets/image/image.png" class="w-100 h-100 object-fit-cover img-thumbnail rounded-3" alt="">
+                                            </div>
+                                            <!-- card -->
+                                            <div class="card-body" style="height: 40%;">
+                                                <h4>coffee</h4>
+                                                <p class="m-0">Lorem ipsum dolor similique ut blanditiis repudiandae?</p>
+                                                <p class="m-0 py-2">$1.5$</p>
+                                                <div class="d-flex justify-content-between">
+                                                    <button class="btn px-3 btn-primary">Add To Card</button>
+                                                    <button class="btn px-3 btn-danger">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <!-- <div class="tab-content">
+                            <div class="tab-pane active" id="all" role="tabpanel" aria-labelledby="all-tab" tabindex="0">All</div>
+                            <div class="tab-pane" id="milktea" role="tabpanel" aria-labelledby="milktea-tab" tabindex="0">Milk Tea</div>
+                            <div class="tab-pane" id="coffee" role="tabpanel" aria-labelledby="coffee-tab" tabindex="0">Coffee</div>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- meet our teams -->
+        <div class="container-fluid py-5 border-top" id="service" style="background-color: rgb(103, 11, 11);">
+            <!-- desciption -->
+            <div class="col-md-10 col-lg-7 h-50 mx-auto d-flex flex-column justify-content-cente align-items-center">
+                <h3 class="text-light fw-bolder text-decoration-underline">Our Team</h3>
+                <p class="text-light text-center py-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae, sint, voluptate ipsum vel numquam quia saepe repellat quis ipsa exercitationem quo distinctio magni tempora sunt laboriosam labore! Harum, voluptate rerum.
+                Molestias ipsam quaerat autem ipsum praesentium cupiditate corrupti, inventore mollitia est provident quae quis possimus facere porro nemo veniam optio in? Temporibus molestias fugiat hic laborum possimus quis, harum ducimus.
+                Delectus iste, asperiores temporibus soluta illum harum. Dicta molestias esse reiciendis. Cupiditate dolorem tenetur, odio voluptatum, quos obcaecati laborum magni placeat assumenda pariatur est doloribus recusandae sequi, mollitia non totam?</p>
+            </div>
+            <div class="container row mx-auto">
+                <!-- card-profile -->
+                <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 500px;">
+                    <!-- image -->
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h3 class="mt-3 m-0">DKL</h3>
+                            <p class="fs-5 mt-1">Position: Manager</p>
+                        </div>
+                        <div class="card-body overflow-hidden">
+                            <img src="https://i.pinimg.com/1200x/80/de/ab/80deabcee533b55b21d5c21ee3f1376a.jpg" class="object-fit-cover h-100 w-100 rounded-3" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 500px;">
+                    <!-- image -->
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h3 class="mt-3 m-0">BIGSO</h3>
+                            <p class="fs-5 mt-1">Position: Barista</p>
+                        </div>
+                        <div class="card-body overflow-hidden">
+                            <img src="https://i.pinimg.com/736x/84/3a/52/843a52a355d68dba67ab5fad11353760.jpg" class="object-fit-cover h-100 w-100 rounded-3" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 500px;">
+                    <!-- image -->
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h3 class="mt-3 m-0">Y2K</h3>
+                            <p class="fs-5 mt-1">Position: Cashier</p>
+                        </div>
+                        <div class="card-body overflow-hidden">
+                            <img src="https://i.pinimg.com/736x/39/36/2f/39362ffbcd42461979a3062e44f20faa.jpg" class="object-fit-cover h-100 w-100 rounded-3" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3 mb-3" style="height: 500px;">
+                    <!-- image -->
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h3 class="mt-3 m-0">Y2K</h3>
+                            <p class="fs-5 mt-1">Position: Cashier</p>
+                        </div>
+                        <div class="card-body overflow-hidden">
+                            <img src="https://i.pinimg.com/736x/39/36/2f/39362ffbcd42461979a3062e44f20faa.jpg" class="object-fit-cover h-100 w-100 rounded-3" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="pt-4 pb-4 border-top" style="background-color: rgb(138, 35, 35);">
+        <div class="container" id="contect">
+            <div class="row text-light">
+
+                <!-- about+logo -->
+                <div class="mb-4 col-lg-3 col-md-6">
+                    <img class="w-75 rounded-circle" src="/Project-ECoffee/assets/image/logo.png" alt="background-color">
+                    <p>Coffee Shop</p>
+
+                    <h4 class="text-warning">About</h4>
+                    <p>I make this website for the people who don't want to go outside.</p>
+
+                    <h4 class="text-warning">Contect</h4>
+                    <div class="">
+                        <p><i class="bi bi-telephone-fill me-3 text-warning"></i>+855 999 999 999</p>
+                        <p><i class="bi bi-envelope-fill me-3 text-warning"></i>phengdeveloper4@gmail.com</p>
+                    </div>
+                </div> 
+
+                <!-- link -->
+                <div class="under mb-4 col-lg-3 col-md-6">
+                    <h4 class="text-warning">Quick Links</h4>
+                    <a href="#" class="d-flex text-decoration-none text-light">About Us</a>
+                    <a href="#" class="d-flex text-decoration-none text-light">Menu</a>
+                    <a href="#" class="d-flex text-decoration-none text-light">Find Us</a>
+                    <a href="#" class="d-flex text-decoration-none text-light">Gallery</a>
+                </div>
+
+                <!-- support -->
+                <div class="under mb-4 col-lg-3 col-md-6">
+                    <h4 class="text-warning">Support</h4>
+                    <a href="#" class="d-flex text-decoration-none text-light">Services</a>
+                    <a href="#" class="d-flex text-decoration-none text-light">Order Online</a>
+                    <a href="#" class="d-flex text-decoration-none text-light">Privacy Policy</a>
+                    <a href="#" class="d-flex text-decoration-none text-light">Terms & Condition</a>
+                </div>
+                
+                <!-- subscribe -->
+                <div class="mb-4 col-lg-3 col-md-6">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.4816017352964!2d104.88816677510027!3d11.568675988632428!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109519fe4077d69%3A0x20138e822e434660!2sRoyal%20University%20of%20Phnom%20Penh!5e1!3m2!1sen!2skh!4v1771923339787!5m2!1sen!2skh" 
+                    width="100%" height="50%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <h4>Subscribe for Offers</h4>
+                    <div class="d-flex my-3">
+                        <!-- <i class="bi bi-envelope-fill me-3 text-dark position-absolute top-0 mx-2 fs-4"></i> -->
+                        <input type="text" class="form-control" placeholder="Enter your Email">
+                    </div>
+                    <input type="text" class="form-control my-3" placeholder="Enter Name">
+                    <textarea class="form-control shadow-none my-3" rows="3" placeholder="Your Messange"></textarea>
+                    <button class="subscribe btn btn-warning border-0 w-50">Subcribe</button>
+                </div>
+                <div class="border-bottom mt-5"></div>
+            </div>
+        </div>
+        <div class="container">
+            <p class="text-light fs-6 d-flex justify-content-end me-5">&copy; 2025 Coffee Cafe, All right reserved | Build by PHERN SOPHENG</p>
+            <div class="d-flex justify-content-center fs-3">
+                <a href="https://facebook.com"><i class="bi bi-facebook me-2 text-light"></i></a>
+                <a href="https://google.com"><i class="bi bi-google me-2 text-light"></i></a>
+                <a href="https://instagram.com"><i class="bi bi-instagram me-2 text-light"></i></a>
+                <a href="https://xtwitter.com"><i class="bi bi-twitter me-2 text-light"></i></a> 
+            </div> 
+        </div>  
+    </footer>
+</body>
+</html>
